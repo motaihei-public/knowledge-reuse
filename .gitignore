@@ -1,0 +1,9 @@
+# 手元の資料の写し。公開しない
+原本_非公開/
+
+# 作業ファイル
+*.tmp
+~$*
+.obsidian/
+Thumbs.db
+desktop.ini
